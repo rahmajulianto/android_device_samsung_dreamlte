@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dialer_dark_theme_color">#FF0A84FF</color>
+    <color name="dialer_dark_theme_color_20pct">#330A84FF</color>
+    <color name="dialer_dark_theme_color_dark">#FF000000</color>
+    <color name="dialer_dark_secondary_color">#FF30D158</color>
+</resources>

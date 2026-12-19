@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="calculator_accent_color">#FFFF9F0A</color>
+    <color name="calculator_primary_color">@color/primary_monet_color</color>
+    <color name="calculator_statusbar_color">@color/primary_monet_color</color>
+    <color name="calculator_error_color">#FFFF3B30</color>
+    <color name="display_background_color">@color/calculator_primary_color</color>
+    <color name="display_formula_text_color">#FF000000</color>
+    <color name="display_result_text_color">#FF6D6D72</color>
+    <color name="display_result_exponent_text_color">#FF8E8E93</color>
+    <color name="pad_numeric_background_color">@color/calculator_primary_color</color>
+    <color name="pad_operator_background_color">@color/calculator_primary_color</color>
+    <color name="pad_advanced_background_color">@color/calculator_primary_color</color>
+    <color name="pad_button_text_color">#FF000000</color>
+    <color name="pad_button_advanced_text_color">#FFFFFFFF</color>
+    <color name="pad_button_ripple_color">#28000000</color>
+</resources>

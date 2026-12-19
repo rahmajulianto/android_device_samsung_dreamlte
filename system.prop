@@ -1,0 +1,11 @@
+# ArrowOS-HK About Phone, Hardware Info & Maintainer metadata (Samsung Galaxy S8 / dreamlte)
+ro.ext.brand=Samsung
+ro.ext.model=SM-G950F
+ro.ext.processor=Exynos 8895
+ro.ext.battery=3000
+ro.ext.camera.rear=12
+ro.ext.camera.front=8
+ro.ext.maintainer=@admsoloraya
+
+# Enable SurfaceFlinger cross-window Liquid Glass blur (dreamlte only)
+ro.surface_flinger.supports_background_blur=1

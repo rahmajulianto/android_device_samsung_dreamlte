@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="settingslib_state_on_color">#FFFFFFFF</color>
+    <color name="settingslib_state_off_color">#FFFFFFFF</color>
+    <color name="settingslib_colorSurfaceHeader">#FFF2F2F7</color>
+    <color name="settingslib_colorSurfaceVariant">#FFFFFFFF</color>
+    <color name="settingslib_surface_light">#FFFFFFFF</color>
+    <color name="settingslib_colorSurface">#FFFFFFFF</color>
+    <color name="settingslib_dialog_background">#FFFFFFFF</color>
+    <color name="settingslib_dialog_accent">#FF007AFF</color>
+    <color name="settingslib_accent_device_default_light">#FF007AFF</color>
+    <color name="settingslib_accent_primary_variant">#FF007AFF</color>
+    <color name="settingslib_background_device_default_light">#FFF2F2F7</color>
+    <color name="settingslib_primary_device_default_settings_light">#FFF2F2F7</color>
+    <color name="settingslib_text_color_preference_category_title">#FF6D6D72</color>
+    <color name="settingslib_track_on_color">#FF34C759</color>
+    <color name="settingslib_track_off_color">#FFE5E5EA</color>
+    <color name="settingslib_thumb_on_color">#FFFFFFFF</color>
+    <color name="settingslib_thumb_off_color">#FFFFFFFF</color>
+</resources>

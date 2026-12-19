@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="settingslib_switchbar_margin">10dp</dimen>
+    <dimen name="settingslib_switchbar_padding_left">18dp</dimen>
+    <dimen name="settingslib_switchbar_padding_right">18dp</dimen>
+    <dimen name="settingslib_min_switch_width">52dp</dimen>
+    <dimen name="settingslib_min_switch_bar_height">56dp</dimen>
+    <dimen name="settingslib_switch_bar_radius">24dp</dimen>
+</resources>

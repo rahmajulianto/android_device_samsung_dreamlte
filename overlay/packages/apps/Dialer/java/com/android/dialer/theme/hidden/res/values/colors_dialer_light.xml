@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dialer_theme_color">#FF007AFF</color>
+    <color name="dialer_theme_color_20pct">#33007AFF</color>
+    <color name="dialer_theme_color_dark">@color/dialer_background_color</color>
+    <color name="dialer_secondary_color">#FF34C759</color>
+    <color name="dialer_background_color">#FFFFFFFF</color>
+    <color name="dialer_background_floating">#FFF2F2F7</color>
+    <color name="dialer_ripple_color">#1F000000</color>
+    <color name="dialer_search_bar_color">#FFF2F2F7</color>
+    <color name="settings_primary_dark">#FF007AFF</color>
+    <color name="settings_primary">#FF007AFF</color>
+    <color name="rounded_dialpad_bg_color">#FFF2F2F7</color>
+</resources>

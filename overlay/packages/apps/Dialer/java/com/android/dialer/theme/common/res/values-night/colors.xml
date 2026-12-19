@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dialer_call_green">#FF30D158</color>
+    <color name="dialer_end_call_button_color">#FFFF453A</color>
+    <color name="dialer_divider_line_color">#FF2C2C2E</color>
+    <color name="dialer_link_color">#FF0A84FF</color>
+    <color name="dialer_snackbar_action_text_color">#FF0A84FF</color>
+    <color name="dialer_settings_theme_color_dark">#FF000000</color>
+</resources>

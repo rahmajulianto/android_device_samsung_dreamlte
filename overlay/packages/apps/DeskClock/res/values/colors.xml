@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hairline">#FF2C2C2E</color>
+    <color name="default_background">#FF000000</color>
+    <color name="accent_color">#FFFF9F0A</color>
+    <color name="accent_color2">#FFFF9F0A</color>
+    <color name="secondary_color">#FF1C1C1E</color>
+    <color name="default_background_lighter">#FF1C1C1E</color>
+</resources>

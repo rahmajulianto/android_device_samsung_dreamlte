@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="status_bar_height_portrait">32dp</dimen>
+    <dimen name="status_bar_height_default">32dp</dimen>
+    <!-- Authentic iOS 27 Liquid Glass modal dialog corner radius -->
+    <dimen name="config_dialogCornerRadius">26dp</dimen>
+</resources>

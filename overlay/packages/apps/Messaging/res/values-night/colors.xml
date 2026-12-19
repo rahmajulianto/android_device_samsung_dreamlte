@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lineage_accent">#FF0A84FF</color>
+    <color name="window_background">#FF000000</color>
+    <color name="primary_color">#FF000000</color>
+    <color name="action_bar_background_color">#FF000000</color>
+    <color name="action_bar_background_color_dark">#FF000000</color>
+    <color name="contextual_action_bar_background_color">#FF1C1C1E</color>
+</resources>

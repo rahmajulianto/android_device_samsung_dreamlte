@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<favorites xmlns:launcher="http://schemas.android.com/apk/res-auto/com.android.launcher3">
+
+    <!-- Floating iOS 27 Liquid Glass Dock (5 balanced icons) -->
+    <include launcher:workspace="@xml/dw_hotseat_5" />
+
+    <!-- Screen 0 Row 1: Complete symmetrical 5-icon iOS 27 row (zero empty slots) -->
+    <favorite
+        launcher:packageName="com.simplemobiletools.calendar.pro"
+        launcher:className="com.simplemobiletools.calendar.pro.activities.SplashActivity.Orange"
+        launcher:screen="0"
+        launcher:x="0"
+        launcher:y="1" />
+    <favorite
+        launcher:packageName="com.simplemobiletools.gallery.pro"
+        launcher:className="com.simplemobiletools.gallery.pro.activities.SplashActivity.Orange"
+        launcher:screen="0"
+        launcher:x="1"
+        launcher:y="1" />
+    <favorite
+        launcher:packageName="com.android.deskclock"
+        launcher:className="com.android.deskclock.DeskClock"
+        launcher:screen="0"
+        launcher:x="2"
+        launcher:y="1" />
+    <favorite
+        launcher:packageName="com.android.calculator2"
+        launcher:className="com.android.calculator2.Calculator"
+        launcher:screen="0"
+        launcher:x="3"
+        launcher:y="1" />
+    <favorite
+        launcher:packageName="com.android.settings"
+        launcher:className="com.android.settings.Settings"
+        launcher:screen="0"
+        launcher:x="4"
+        launcher:y="1" />
+
+    <!-- Row 2 Col 0: Play Store -->
+    <resolve launcher:screen="0" launcher:x="0" launcher:y="2">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_MARKET;end" />
+    </resolve>
+</favorites>

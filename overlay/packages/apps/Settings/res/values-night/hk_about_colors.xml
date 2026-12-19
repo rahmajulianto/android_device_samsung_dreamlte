@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hk_about_card_bg">#FF1C1C1E</color>
+    <color name="hk_about_divider">#FF2C2C2E</color>
+    <color name="hk_about_dot_matrix_tint">#1CFFFFFF</color>
+    <color name="hk_about_zram_bg">#14FFFFFF</color>
+    <color name="hk_about_zram_stroke">#28FFFFFF</color>
+    <color name="hk_storage_bar_track">#FF2C2C2E</color>
+</resources>

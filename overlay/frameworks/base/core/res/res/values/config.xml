@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- iOS 27 superellipse squircle icon mask -->
+    <string name="config_icon_mask" translatable="false">"M50,0 C10,0 0,10 0,50 0,90 10,100 50,100 90,100 100,90 100,50 100,10 90,0 50,0 Z"</string>
+    <bool name="config_useRoundIcon">false</bool>
+
+    <!-- SF-Pro-style clean geometric typography (bundled Inter variable font) -->
+    <string name="config_bodyFontFamily" translatable="false">inter</string>
+    <string name="config_bodyFontFamilyMedium" translatable="false">inter-medium</string>
+    <string name="config_headlineFontFamily" translatable="false">inter</string>
+    <string name="config_headlineFontFamilyMedium" translatable="false">inter-medium</string>
+    <string name="config_clockFontFamily" translatable="false">inter-medium</string>
+
+    <!-- Gesture Navigation with iOS Home Indicator pill by default -->
+    <integer name="config_navBarInteractionMode">2</integer>
+
+    <!-- iOS 27 rounded system dialogs and controls -->
+    <dimen name="config_dialogCornerRadius">26dp</dimen>
+    <dimen name="config_bottomDialogCornerRadius">28dp</dimen>
+    <dimen name="config_buttonCornerRadius">14dp</dimen>
+    <dimen name="config_progressBarCornerRadius">8dp</dimen>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.KeyguardSliceView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center_horizontal"
+    android:gravity="center_horizontal"
+    android:clipToPadding="false"
+    android:orientation="vertical"
+    android:paddingStart="0dp"
+    android:paddingEnd="0dp">
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:visibility="gone"
+        android:textColor="?attr/wallpaperTextColor"
+        android:theme="@style/TextAppearance.Keyguard" />
+    <view
+        class="com.android.keyguard.KeyguardSliceView$Row"
+        android:id="@+id/row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal" />
+</com.android.keyguard.KeyguardSliceView>

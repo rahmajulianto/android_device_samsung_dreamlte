@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_color">#FF007AFF</color>
+    <color name="action_bar_background_color">#FF007AFF</color>
+    <color name="action_bar_background_color_dark">#FF0062CC</color>
+    <color name="contextual_action_bar_background_color">#FF007AFF</color>
+    <color name="archived_conversation_action_bar_background_color">#FF0062CC</color>
+    <color name="archived_conversation_action_bar_background_color_dark">#FF007AFF</color>
+    <color name="window_background">#FFFFFFFF</color>
+</resources>

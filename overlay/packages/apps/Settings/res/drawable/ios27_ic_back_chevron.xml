@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:width="36dp" android:height="36dp"/>
+            <solid android:color="#F4FFFFFF"/>
+            <stroke android:width="1dp" android:color="#22000000"/>
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ios27_ic_back_chevron_glyph"
+        android:gravity="center"
+        android:left="7dp" android:top="8dp" android:right="9dp" android:bottom="8dp"/>
+</layer-list>

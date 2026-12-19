@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_about_rom_name" translatable="false">ArrowOS</string>
+    <string name="config_about_brand_name" translatable="false">Samsung</string>
+    <bool name="config_about_custom_device_banner">true</bool>
+    <color name="hk_about_card_bg">#FFFFFFFF</color>
+    <color name="hk_about_divider">#FFE5E5EA</color>
+    <color name="hk_about_dot_matrix_tint">#14000000</color>
+    <color name="hk_storage_bar_track">#FFE5E5EA</color>
+    <string name="hk_maintainer_region" translatable="false">Solo Raya, ID</string>
+    <string name="hk_maintainer_bio" translatable="false">Samsung Galaxy S8 (dreamlte) Unofficial Maintainer from Solo Raya. Custom Exynos 8895 kernel, native Dynamic Island, and full hardware stability.</string>
+    <string name="hk_maintainer_stack_summary" translatable="false">BakaSU v4.2.0-rc3 · SuSFS v2.4.0 · SELinux Enforcing</string>
+    <string name="hk_maintainer_changelog_date" translatable="false">2026-12-19</string>
+    <string name="hk_maintainer_changelog" translatable="false">• Camera HAL: Fixed Exynos 8895 Android 9 vs Android 13 android::Fence ABI heap overflow via native FenceShim and /data/vendor/camera ISP_CV init\n\n• Dynamic Island v3: Native physics-based capsule, charging, media, notifications, expanded card positioning, and full-width progressive status bar blur\n\n• UI &amp; SystemUI: Unified status bar ring, Control Center (2-row paged tiles + active icon fix), rounded grouped Settings, and custom icon pack\n\n• System &amp; Kernel: Exynos 8895 4.4.302 with BakaSU v4.2.0-rc3 + SuSFS v2.4.0, SELinux Enforcing, Auto ADB (ro.adb.secure=1), and Telkomsel LTE CA support</string>
+</resources>

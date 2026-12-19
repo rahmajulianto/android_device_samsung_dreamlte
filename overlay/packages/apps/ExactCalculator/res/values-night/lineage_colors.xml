@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="calculator_accent_color">#FFFF9F0A</color>
+    <color name="pad_operator_background_color">@color/primary_monet_color</color>
+    <color name="pad_button_advanced_text_color">#FFFFFFFF</color>
+    <color name="display_formula_text_color">#FFFFFFFF</color>
+    <color name="display_result_text_color">#FF8E8E93</color>
+    <color name="display_result_exponent_text_color">#FF636366</color>
+    <color name="pad_button_text_color">#FFFFFFFF</color>
+    <color name="pad_button_ripple_color">#38FFFFFF</color>
+    <color name="monet_background_secondary_device_default">#FF333333</color>
+    <color name="accent_background_device_default">#FFFF9F0A</color>
+    <color name="monet_background_device_default">#FF000000</color>
+</resources>

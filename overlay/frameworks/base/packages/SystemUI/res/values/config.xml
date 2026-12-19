@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_ios27_duo_default">true</bool>
+
+    <!-- iOS 27 Lockscreen circular Liquid Glass shortcuts: Flashlight (left) + Camera (right) -->
+    <string-array name="config_keyguardQuickAffordanceDefaults" translatable="false">
+        <item>bottom_start:flashlight</item>
+        <item>bottom_end:camera</item>
+    </string-array>
+
+    <!-- Clean iOS 27 Control Center default tiles (removes Android mic/cam/controls privacy clutter) -->
+    <string name="quick_settings_tiles_default" translatable="false">internet,bt,flashlight,dnd,alarm,airplane,rotation,battery,screenrecord,dark,hotspot,night,cast,location</string>
+    <bool name="config_dynamic_island_default">true</bool>
+    <integer name="config_dynamic_island_height_dp">24</integer>
+    <integer name="config_dynamic_island_offset_x_dp">0</integer>
+    <integer name="config_dynamic_island_offset_y_dp">0</integer>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="clock_padding_start">0dp</dimen>
+    <dimen name="below_clock_padding_start">0dp</dimen>
+    <dimen name="below_clock_padding_end">0dp</dimen>
+    <dimen name="below_clock_padding_start_icons">0dp</dimen>
+</resources>

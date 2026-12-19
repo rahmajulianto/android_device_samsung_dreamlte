@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navigationBar_color">@color/primary_monet_color</color>
+    <color name="navigationBar_divider">#00000000</color>
+    <color name="monet_background_secondary_device_default">#FFE5E5EA</color>
+    <color name="accent_background_device_default">#FFFF9F0A</color>
+    <color name="monet_background_device_default">#FFF2F2F7</color>
+</resources>
